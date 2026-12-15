@@ -51,7 +51,7 @@ formation-reseaux-telecommunications/
 
 | Période | Travail réalisé |
 | --- | --- |
-| Décembre 2026 | Création du dépôt et mise en place de son organisation |
+| Décembre 2026 | Création du dépôt, publication du README et connexion de GitHub à VS Code |
 
 ## 🤝 Échanges
 
