@@ -1,2 +1,2 @@
 # formation-reseaux-telecommunications
-Mes apprentissages, exercice et projets en RIT
+Mes apprentissages, exercice et projets en Réseaux Informatiques et Télécommunications 
