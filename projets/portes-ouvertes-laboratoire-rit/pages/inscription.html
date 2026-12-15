@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Formulaire d’inscription à la journée portes ouvertes du laboratoire RIT : choix du créneau et des ateliers.">
+    <title>Inscription — Portes ouvertes du laboratoire RIT</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Inscription à la journée portes ouvertes</h1>
+        <p>Choisissez votre créneau et vos ateliers, puis vérifiez vos choix avant l’envoi.</p>
+    </header>
+
+    <nav aria-label="Navigation principale">
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../programme.html">Programme</a></li>
+            <li><a href="visite.html">Visite</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Formulaire d’inscription</h2>
+            <p>Formulaire de démonstration : utilisez uniquement des données fictives.</p>
+
+            <form method="post" action="/inscriptions" enctype="multipart/form-data">
+                <div>
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" maxlength="40" placeholder="Ex. : YAGO Florentin">
+                </div>
+
+                <div>
+                    <label for="etablissement">Établissement</label>
+                    <input type="text" id="etablissement" name="etablissement" value="Lycée fictif de démonstration">
+                </div>
+
+                <div>
+                    <label for="code-demo">Code de démo</label>
+                    <input type="password" id="code-demo" name="code_demo" placeholder="Code fictif">
+                </div>
+
+                <fieldset>
+                    <legend>Ateliers choisis</legend>
+                    <div>
+                        <input type="checkbox" id="atelier-relier" name="ateliers" value="relier-deux-postes">
+                        <label for="atelier-relier">08 h – 09 h, salle A : Relier deux postes</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="atelier-paquets" name="ateliers" value="observer-les-paquets" checked>
+                        <label for="atelier-paquets">09 h – 10 h, salle A : Observer les paquets</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="atelier-routage" name="ateliers" value="comprendre-le-routage">
+                        <label for="atelier-routage">10 h – 11 h, salle B : Comprendre le routage</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Mode de visite</legend>
+                    <div>
+                        <input type="radio" id="visite-seul" name="mode_visite" value="seul" checked>
+                        <label for="visite-seul">Seul</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="visite-groupe" name="mode_visite" value="en-groupe">
+                        <label for="visite-groupe">En groupe</label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <label for="creneau">Créneau souhaité</label>
+                    <select id="creneau" name="creneau">
+                        <option value="08h-09h">08 h – 09 h : Relier deux postes, salle A</option>
+                        <option value="09h-10h" selected>09 h – 10 h : Observer les paquets, salle A</option>
+                        <option value="10h-11h">10 h – 11 h : Comprendre le routage, salle B</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message">Votre question</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Posez votre question sur la journée portes ouvertes"></textarea>
+                </div>
+
+                <div>
+                    <label for="piece-jointe">Pièce jointe fictive</label>
+                    <input type="file" id="piece-jointe" name="piece_jointe">
+                </div>
+
+                <div>
+                    <input type="submit" value="Envoyer l’inscription">
+                    <button type="reset">Réinitialiser</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Site réalisé par YAGO Florentin — Licence 3 RIT.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Visite multimédia du laboratoire RIT : schéma de topologie, consigne audio et démonstration vidéo de l’atelier Observer les paquets.">
+    <title>Visite multimédia — Portes ouvertes du laboratoire RIT</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body id="haut">
+    <header>
+        <h1>Visite multimédia du laboratoire</h1>
+        <p>Préparez l’atelier « Observer les paquets » : salle A, de 09 h à 10 h.</p>
+    </header>
+
+    <nav aria-label="Navigation principale">
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../programme.html">Programme</a></li>
+            <li><a href="inscription.html">Inscription</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="image">
+            <h2>Image : la topologie du laboratoire</h2>
+            <figure>
+                <img src="../medias/topologie.png" alt="Schéma du réseau fictif 192.168.10.0/24 : le poste PC1, d’adresse 192.168.10.21, est relié par un câble au commutateur SW1, lui-même relié au routeur R1, d’adresse 192.168.10.1, qui sert de passerelle par défaut à PC1." title="Topologie du réseau du laboratoire RIT : PC1, SW1 et R1" width="1200" height="675">
+                <figcaption>Topologie du réseau fictif 192.168.10.0/24 — schéma réalisé par YAGO Florentin.</figcaption>
+            </figure>
+            <p><a href="../medias/topologie.png">Ouvrir le fichier image original</a></p>
+
+            <h3>Pourquoi le format PNG pour cette image ?</h3>
+            <p>Le schéma est une image composée de formes, de traits et de texte. Le format PNG conserve ces éléments nets, sans les artefacts de compression d’un format photographique, et il gère la transparence. Il convient donc bien à un schéma technique.</p>
+            <p>Pour une photo, je choisirais le JPEG, qui compresse efficacement les images riches en couleurs. Pour un schéma avec transparence, je choisirais le PNG, qui conserve un fond transparent. Pour une animation simple, je choisirais le GIF, qui enchaîne plusieurs images dans un même fichier.</p>
+            <p>Un fichier BMP peut alourdir la page parce qu’il stocke les pixels presque sans compression : son poids devient vite très élevé, ce qui ralentit le chargement.</p>
+        </section>
+
+        <section>
+            <h2>Consigne audio</h2>
+            <h3>Ce qu’il faut observer pendant l’atelier</h3>
+            <p>Écoutez la consigne avant la démonstration. Enregistrement réalisé par YAGO Florentin.</p>
+            <audio controls preload="metadata" src="../medias/consigne.mp3">
+                Votre navigateur ne permet pas de lire ce fichier audio.
+            </audio>
+        </section>
+
+        <section id="demonstration">
+            <h2>Démonstration</h2>
+
+            <h3>Démonstration locale : la configuration IPv4 de PC1</h3>
+            <p>Cette vidéo montre la lecture de la configuration IPv4 de PC1, puis la vérification de la passerelle R1. Vidéo réalisée par YAGO Florentin.</p>
+            <video controls preload="metadata" poster="../medias/topologie.png" width="960" height="540" src="../medias/demo.mp4">
+                Votre navigateur ne permet pas de lire cette vidéo.
+            </video>
+
+            <h3>Vidéo en ligne en complément</h3>
+            <p>En complément, cette vidéo en ligne présente Cisco IOS, PuTTY et Wireshark, l’analyseur de paquets utilisé pour observer le trafic. Source : YouTube.</p>
+            <iframe src="https://www.youtube.com/embed/ghmPmZh5e-U" title="Vidéo en ligne : Cisco IOS, PuTTY et Wireshark en 5 minutes" allowfullscreen></iframe>
+        </section>
+
+        <a class="retour-haut" href="#haut">Retour en haut de la page</a>
+    </main>
+
+    <footer>
+        <p>Site réalisé par YAGO Florentin — Licence 3 RIT.</p>
+    </footer>
+</body>
+</html>

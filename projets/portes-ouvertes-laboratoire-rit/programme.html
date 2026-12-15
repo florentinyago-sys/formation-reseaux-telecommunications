@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Programme de la journée portes ouvertes du laboratoire RIT : horaires, salles, ateliers et équipements.">
+    <title>Programme — Portes ouvertes du laboratoire RIT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Programme de la journée</h1>
+        <p>Trois ateliers pour découvrir le laboratoire RIT.</p>
+    </header>
+
+    <nav aria-label="Navigation principale">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="pages/inscription.html">Inscription</a></li>
+            <li><a href="pages/visite.html">Visite</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Les ateliers de la journée</h2>
+            <table>
+                <caption>Programme des ateliers</caption>
+                <thead>
+                    <tr>
+                        <th colspan="4">Journée du laboratoire</th>
+                    </tr>
+                    <tr>
+                        <th>Horaire</th>
+                        <th>Salle</th>
+                        <th>Atelier</th>
+                        <th>Équipement</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>08 h – 09 h</td>
+                        <td rowspan="2">A</td>
+                        <td>Relier deux postes</td>
+                        <td>Commutateur SW1</td>
+                    </tr>
+                    <tr>
+                        <td>09 h – 10 h</td>
+                        <td>Observer les paquets</td>
+                        <td>Poste PC1</td>
+                    </tr>
+                    <tr>
+                        <td>10 h – 11 h</td>
+                        <td>B</td>
+                        <td>Comprendre le routage</td>
+                        <td>Routeur R1</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Matériel utilisé</h2>
+            <ul>
+                <li>Commutateur SW1, pour relier les postes du réseau local.</li>
+                <li>Poste PC1, d’adresse 192.168.10.21 sur le réseau fictif 192.168.10.0/24.</li>
+                <li>Routeur R1, passerelle par défaut d’adresse 192.168.10.1.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Étapes de participation</h2>
+            <ol>
+                <li>Choisissez votre créneau et vos ateliers dans le programme ci-dessus.</li>
+                <li>Remplissez le formulaire d’inscription en ligne.</li>
+                <li>
+                    Avant la démonstration, effectuez les deux vérifications suivantes :
+                    <ul>
+                        <li>Vérifiez que PC1 possède bien l’adresse 192.168.10.21 avec le masque 255.255.255.0.</li>
+                        <li>Vérifiez que la passerelle par défaut de PC1 est bien le routeur R1, d’adresse 192.168.10.1.</li>
+                    </ul>
+                </li>
+                <li>Présentez-vous dans la salle indiquée quelques minutes avant le début de l’atelier.</li>
+            </ol>
+            <p>Prêt à participer ? <a href="pages/inscription.html">Accédez au formulaire d’inscription</a> ou <a href="index.html">revenez à l’accueil</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Site réalisé par YAGO Florentin — Licence 3 RIT.</p>
+    </footer>
+</body>
+</html>

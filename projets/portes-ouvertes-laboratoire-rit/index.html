@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Auteur : YAGO Florentin, Licence 3 Réseaux Informatique et Télécommunication -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Journée portes ouvertes du laboratoire RIT : programme des ateliers, visite multimédia et inscription des futurs étudiants.">
+    <title>Accueil — Portes ouvertes du laboratoire RIT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portes ouvertes du laboratoire RIT</h1>
+        <p>Découvrez nos ateliers réseaux et télécommunications.</p>
+    </header>
+
+    <nav aria-label="Navigation principale">
+        <ul>
+            <li><a href="programme.html">Programme</a></li>
+            <li><a href="pages/inscription.html">Inscription</a></li>
+            <li>
+                <a href="pages/visite.html">Visite</a>
+                <ul class="sous-menu">
+                    <li><a href="pages/visite.html#image">Image</a></li>
+                    <li><a href="pages/visite.html#demonstration">Démonstration</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Bienvenue aux futurs étudiants</h2>
+            <div class="presentation">
+                <p>Cette journée s’adresse aux futurs étudiants qui souhaitent découvrir la formation en Réseaux Informatique et Télécommunication, rencontrer les enseignants et observer le matériel du laboratoire.</p>
+                <p>L’objectif est de vous aider à choisir un atelier, à repérer la salle où vous rendre et à préparer votre inscription avant votre arrivée.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Ateliers <span class="a-la-une">à la une</span></h2>
+            <h3>Observer les paquets</h3>
+            <p>
+                Salle A<br>
+                09 h – 10 h
+            </p>
+            <p>Dans cet atelier, vous observerez les échanges entre le poste PC1, le commutateur SW1 et le routeur R1 sur le réseau fictif 192.168.10.0/24.</p>
+            <p><strong>Arrivez quelques minutes avant le début de l’atelier</strong> et pensez à <em>noter vos questions</em> pendant la démonstration.</p>
+
+            <h3>Les autres ateliers</h3>
+            <p>Vous pourrez aussi relier deux postes avec le commutateur SW1, puis comprendre le routage avec le routeur R1. Consultez le <a href="programme.html">programme complet des ateliers</a> pour choisir votre parcours.</p>
+        </section>
+
+        <section>
+            <h2>Repères techniques</h2>
+            <div class="encadre-technique">
+                <p>Un octet admet 2<sup>8</sup> valeurs. Le nombre 1000<sub>2</sub> représente 8 en décimal.</p>
+                <p>Adresse de PC1 : 192.168.10.21. Passerelle par défaut R1 : 192.168.10.1. Masque du réseau /24 : 255.255.255.0.</p>
+            </div>
+            <p>Pour aller plus loin, consultez la <a href="https://developer.mozilla.org/fr/docs/Web/HTML" title="Documentation MDN sur le langage HTML">documentation MDN sur le langage HTML</a>.</p>
+            <p>Vous pouvez aussi ouvrir <a href="medias/topologie.png">le fichier image original de la topologie du laboratoire</a>.</p>
+        </section>
+
+        <section>
+            <h2>Projet et publication</h2>
+
+            <h3>1. Demande et réponse du site hébergé</h3>
+            <p>Une fois le site hébergé, le navigateur du visiteur, qui joue le rôle de client, demande le fichier programme.html au serveur web. Le serveur renvoie ce fichier au navigateur, qui l’affiche. La personne qui administre le site dépose et met à jour les fichiers, configure l’hébergement et veille à la disponibilité et à la sécurité du site.</p>
+
+            <h3>2. Rôle de FTP lors de la publication</h3>
+            <p>FTP peut servir à transférer les fichiers du site, depuis l’ordinateur de l’auteur vers le serveur d’hébergement, au moment de la publication ou d’une mise à jour.</p>
+
+            <h3>3. Exemple de HTML et exemple de CSS</h3>
+            <p>Exemple de HTML : la balise h1 structure le titre principal de cette page et la liste du menu organise la navigation. Exemple de CSS : la classe .a-la-une, définie dans style.css, colore en rouge les seuls mots « à la une » du titre de rubrique.</p>
+
+            <h3>4. GET, POST, action et multipart/form-data</h3>
+            <p>Avec GET, les données du formulaire sont ajoutées à l’URL, après le point d’interrogation, et restent donc visibles. Avec POST, elles sont envoyées dans le corps de la requête HTTP. L’attribut action indique l’adresse à laquelle le formulaire est envoyé, ici l’adresse fictive /inscriptions. L’attribut enctype="multipart/form-data" découpe l’envoi en plusieurs parties, ce qui permet de transmettre à la fois les champs du formulaire et le contenu d’un fichier joint.</p>
+
+            <h3>Rôle de type="button"</h3>
+            <p>Un bouton de type="button" n’a aucun comportement automatique : il ne soumet pas le formulaire et ne le réinitialise pas. Il sert à déclencher une action programmée, par exemple en JavaScript. Dans notre formulaire, l’envoi est assuré par l’input de type submit et la réinitialisation par le button de type reset.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Site réalisé par YAGO Florentin — Licence 3 RIT.</p>
+    </footer>
+</body>
+</html>
